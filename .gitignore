@@ -1,0 +1,31 @@
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.DS_Store
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Backend
+backend/data/
+backend/server
+backend/server.exe
+backend/*.exe
+backend/*.out
+backend/*.app
+
+# Infrastructure / Data
+infra/pgdata/
+
+# OS/Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Docs (User requested to exclude)
+docs/
